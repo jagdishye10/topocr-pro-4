@@ -62,3 +62,4 @@ Set up one batch profile for your most common document type before you touch a s
 Topocr Pro 4 is a product of its respective vendor. Windows 10 and Windows 11 are trademarks of Microsoft Corporation. Recognition accuracy and output options depend on scan quality and the configuration chosen by the user.
 
 <!-- m:9881196028 -->
+
